@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liliana Marín, Abogada | Gestión y recuperación de cartera</title>
+<meta name="description" content="Análisis de cartera, estrategia y recuperación: cobro prejurídico, proceso ejecutivo y evaluación de venta de cartera.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#0a1f3c;--azul:#1456a0;--cielo:#7fb4e6;--hielo:#eef5fc;--tinta:#1b2a3f;--blanco:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.65 Manrope,system-ui,sans-serif;color:var(--tinta);background:var(--blanco)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15}
+h1{font-size:clamp(2.2rem,6vw,4rem)} h2{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:14px} h3{font-size:1.2rem;margin-bottom:8px}
+.w{width:min(1100px,100% - 32px);margin:auto}
+section{padding:80px 0;scroll-margin-top:60px}
+header{position:sticky;top:0;z-index:9;background:var(--noche);color:#fff}
+header .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;padding:14px 0}
+header a{color:#fff;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:.9rem}
+.marca{font-family:Fraunces,serif;font-size:1.25rem}
+.hero{background:linear-gradient(140deg,var(--noche),var(--azul));color:#fff}
+.hero .w{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.hero p{margin:20px 0 28px;font-size:1.1rem;color:#dcebfa}
+.btn{display:inline-block;background:var(--cielo);color:var(--noche);border:0;border-radius:40px;padding:13px 26px;font:800 .95rem Manrope,sans-serif;text-decoration:none;cursor:pointer;margin:0 8px 8px 0}
+.btn.linea{background:transparent;color:#fff;border:1px solid #fff}
+.foto{aspect-ratio:4/5;border-radius:200px 200px 16px 16px;overflow:hidden;background:var(--azul);border:6px solid var(--cielo);display:grid;place-items:center;font:600 5rem Fraunces,serif;position:relative}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:32px}
+.card{background:#fff;border:1px solid #d5e4f3;border-top:4px solid var(--azul);border-radius:12px;padding:24px}
+.hielo{background:var(--hielo)}
+.pasos{counter-reset:p;list-style:none}
+.pasos li{counter-increment:p}
+.pasos li::before{content:counter(p,decimal-leading-zero);font:600 2rem Fraunces,serif;color:var(--azul);display:block}
+.panel{background:#fff;border-radius:16px;padding:24px;box-shadow:0 10px 40px #0a1f3c18;margin-top:28px}
+textarea,input,select{width:100%;padding:11px;border:1px solid #b9d0e8;border-radius:8px;font:inherit;background:#fff;color:var(--tinta)}
+textarea{font-family:ui-monospace,monospace;font-size:.85rem;min-height:150px}
+label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px}
+.kpi{background:var(--noche);color:#fff;border-radius:12px;padding:18px}
+.kpi b{display:block;font:600 1.7rem Fraunces,serif;color:var(--cielo)}
+.tabla{overflow-x:auto;margin-top:20px}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:9px;border-bottom:1px solid #d5e4f3;text-align:left;white-space:nowrap}
+details{border-bottom:1px solid #d5e4f3;padding:16px 0} summary{font-weight:800;cursor:pointer}
+.nota{font-size:.82rem;opacity:.8;margin-top:12px}
+#resultado{margin-top:20px;background:var(--hielo);border-left:4px solid var(--azul);padding:18px;border-radius:8px}
+footer{background:var(--noche);color:#cfe0f3;padding:36px 0;font-size:.9rem}
+.wa{position:fixed;right:16px;bottom:16px;box-shadow:0 6px 20px #0004;margin:0;z-index:9}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr}.foto{max-width:300px;width:100%;margin:auto}section{padding:56px 0}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="marca" href="#inicio">Liliana Marín · Abogada</a>
+<nav><a href="#servicios">Servicios</a><a href="#diagnostico">Analice su cartera</a><a href="#ruta">¿Vender o demandar?</a><a href="#metodo">Método</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="w">
+<div>
+<h1>Su cartera vencida también es un activo. Decidamos qué hacer con ella.</h1>
+<p>Abogada en recuperación de cartera. Desde el análisis de sus cuentas por cobrar hasta el proceso ejecutivo, con una recomendación clara sobre el camino que más le conviene a su empresa.</p>
+<a class="btn" href="#contacto">Solicitar asesoría</a><a class="btn linea" href="#diagnostico">Analizar mi cartera</a>
+</div>
+<div class="foto" role="img" aria-label="Liliana Marín, abogada">LM<img src="assets/liliana.jpg" alt="" onerror="this.remove()"></div>
+</div></section>
+
+<section id="servicios"><div class="w">
+<h2>Mucho más que cobrar</h2>
+<p>Acompañamiento en todo el ciclo de la cartera.</p>
+<div class="grid">
+<article class="card"><h3>Análisis de cartera</h3><p>Estado real por edades, concentración por cliente, morosos y promedio de mora.</p></article>
+<article class="card"><h3>Información para decidir</h3><p>Capital, intereses y riesgo por deudor para ajustar cupos, plazos y políticas comerciales.</p></article>
+<article class="card"><h3>Cobro prejurídico</h3><p>Requerimientos, negociación y acuerdos de pago con respaldo jurídico.</p></article>
+<article class="card"><h3>Proceso ejecutivo</h3><p>Revisión del título, demanda, medidas cautelares y seguimiento hasta el pago.</p></article>
+<article class="card"><h3>Venta de cartera</h3><p>Evaluación de cuánto vale, si conviene cederla y en qué condiciones.</p></article>
+<article class="card"><h3>Prevención</h3><p>Pagarés, contratos, garantías y autorizaciones de datos bien elaborados desde el inicio.</p></article>
+</div></div></section>
+
+<section class="hielo" id="diagnostico"><div class="w">
+<h2>Conozca el estado de su cartera</h2>
+<p>Pegue una factura por línea: <b>cliente; valor; fecha de vencimiento (AAAA-MM-DD)</b>. Los datos se procesan en su navegador y no se envían a ningún servidor.</p>
+<div class="panel">
+<label for="datos">Cartera (datos de ejemplo, reemplácelos)</label>
+<textarea id="datos">Cliente A; 12500000; 2026-11-15
+Cliente B; 8300000; 2026-08-01
+Cliente C; 21000000; 2025-10-20
+Cliente D; 4600000; 2027-01-30
+Cliente B; 3100000; 2026-12-05</textarea>
+<label for="tasa">Interés de mora efectivo anual (%): use la tasa pactada, sin superar el máximo legal vigente</label>
+<input id="tasa" type="number" min="0" step="0.01" placeholder="Escriba la tasa">
+<p style="margin-top:16px"><button class="btn" id="calc" type="button">Analizar</button></p>
+<p id="error" role="alert"></p>
+<div class="grid" id="kpis"></div>
+<div class="tabla" id="tabla"></div>
+<p class="nota">Cálculo orientativo. No reemplaza una liquidación de crédito.</p>
+</div></div></section>
+
+<section id="ruta"><div class="w">
+<h2>¿Vender, demandar o negociar?</h2>
+<p>Responda cuatro preguntas sobre una deuda y obtenga una primera orientación.</p>
+<form class="panel" id="guia">
+<label for="q1">¿Tiene pagaré, letra, factura aceptada u otro documento firmado?</label>
+<select id="q1"><option value="si">Sí</option><option value="no">No o no estoy seguro</option></select>
+<label for="q2">¿El deudor tiene bienes o ingresos identificables?</label>
+<select id="q2"><option value="si">Sí</option><option value="no">No o no lo sé</option></select>
+<label for="q3">¿Cuánto lleva vencida?</label>
+<select id="q3"><option value="a">Menos de 90 días</option><option value="b">De 90 días a 1 año</option><option value="c">Más de 1 año</option></select>
+<label for="q4">¿Qué es más importante para su empresa?</label>
+<select id="q4"><option value="valor">Recuperar el mayor valor posible</option><option value="caja">Tener liquidez pronto</option><option value="cliente">Conservar al cliente</option></select>
+<p style="margin-top:16px"><button class="btn">Ver orientación</button></p>
+<div id="resultado" aria-live="polite" hidden></div>
+</form></div></section>
+
+<section class="hielo" id="metodo"><div class="w">
+<h2>Cómo trabajamos</h2>
+<ol class="grid pasos">
+<li class="card"><h3>Diagnóstico</h3><p>Revisamos cartera, documentos y fechas de prescripción.</p></li>
+<li class="card"><h3>Estrategia</h3><p>Comparamos negociar, demandar, ceder o vender.</p></li>
+<li class="card"><h3>Gestión</h3><p>Cobro dentro de los canales y horarios que permite la ley.</p></li>
+<li class="card"><h3>Recuperación e informe</h3><p>Seguimiento de pagos y aprendizajes para su política de crédito.</p></li>
+</ol></div></section>
+
+<section><div class="w">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué se necesita para un proceso ejecutivo?</summary><p>Un documento que contenga una obligación clara, expresa y exigible (artículo 422 del Código General del Proceso).</p></details>
+<details><summary>¿Las deudas prescriben?</summary><p>Sí. Los plazos dependen del documento. Por ejemplo, la acción cambiaria directa de un pagaré o una letra prescribe en tres años desde el vencimiento. Conviene revisar cuanto antes.</p></details>
+<details><summary>¿Cuándo conviene vender la cartera?</summary><p>Cuando la liquidez inmediata pesa más que el valor final, o cuando el costo y la incertidumbre de cobrar son altos. La venta se hace con descuento.</p></details>
+</div></section>
+
+<section class="hielo" id="contacto"><div class="w">
+<h2>Hablemos de su cartera</h2>
+<form class="panel" id="form">
+<label for="n">Nombre</label><input id="n" required>
+<label for="e">Empresa</label><input id="e">
+<label for="m">¿Qué necesita?</label><textarea id="m" required></textarea>
+<p style="margin-top:16px"><button class="btn">Enviar por WhatsApp</button></p>
+<p id="aviso" role="alert"></p>
+</form></div></section>
+</main>
+
+<footer><div class="w">
+<p><b>Liliana Marín, Abogada</b> · Gestión y recuperación de cartera · Colombia · <a href="https://www.instagram.com/lilianamarinbarrazaa/" target="_blank" rel="noopener" style="color:inherit">Instagram</a></p>
+<p class="nota">La información de este sitio es general y no constituye un concepto jurídico.</p>
+</div></footer>
+<a class="btn wa" id="wa" href="#contacto">WhatsApp</a>
+
+<script>
+// EDITAR: número de WhatsApp con indicativo, solo dígitos (ej. 57XXXXXXXXXX)
+const WHATSAPP = "";
+const $ = id => document.getElementById(id);
+const cop = v => v.toLocaleString("es-CO",{style:"currency",currency:"COP",maximumFractionDigits:0});
+if (WHATSAPP) $("wa").href = "https://wa.me/" + WHATSAPP;
+
+function el(tag, text, cls){const e=document.createElement(tag); if(text!=null)e.textContent=text; if(cls)e.className=cls; return e}
+
+$("calc").onclick = () => {
+  const tasa = (parseFloat($("tasa").value) || 0) / 100;
+  const hoy = new Date(); hoy.setHours(0,0,0,0);
+  const filas = [], malas = [];
+  $("datos").value.split("\n").forEach((l,i) => {
+    if (!l.trim()) return;
+    const [c,v,f] = l.split(";").map(x => (x||"").trim());
+    const valor = Number(v.replace(/[$.\s]/g,"").replace(",","."));
+    const fecha = new Date(f + "T00:00:00");
+    if (!c || !(valor>0) || !/^\d{4}-\d{2}-\d{2}$/.test(f) || isNaN(fecha)) { malas.push(i+1); return }
+    const dias = Math.max(0, Math.round((hoy-fecha)/864e5));
+    filas.push({c,valor,dias,interes: valor*(Math.pow(1+tasa,dias/365)-1)});
+  });
+  $("error").textContent = malas.length ? "Revise las líneas: " + malas.join(", ") + ". No se incluyeron." : "";
+  const suma = (a,k) => a.reduce((s,x)=>s+x[k],0);
+  const venc = filas.filter(x=>x.dias>0);
+  const total = suma(filas,"valor"), vencido = suma(venc,"valor");
+  const kpis = [
+    ["Cartera total", cop(total)],
+    ["Cartera vencida", cop(vencido) + (total ? " (" + Math.round(vencido/total*100) + "%)" : "")],
+    ["Clientes morosos", new Set(venc.map(x=>x.c)).size],
+    ["Mora promedio ponderada", (vencido ? Math.round(venc.reduce((s,x)=>s+x.dias*x.valor,0)/vencido) : 0) + " días"],
+    ["Interés de mora estimado", tasa ? cop(suma(venc,"interes")) : "Falta la tasa"]
+  ];
+  $("kpis").replaceChildren(...kpis.map(([t,v]) => {const d=el("div",t,"kpi"); d.append(el("b",String(v))); return d}));
+  const t = el("table"), h = el("tr");
+  ["Cliente","Capital","Días de mora","Interés","Rango"].forEach(x=>h.append(el("th",x))); t.append(h);
+  filas.sort((a,b)=>b.dias-a.dias).forEach(x => {
+    const r = el("tr");
+    const rango = !x.dias ? "Al día" : x.dias<=30 ? "1 a 30" : x.dias<=90 ? "31 a 90" : x.dias<=360 ? "91 a 360" : "Más de 360";
+    [x.c, cop(x.valor), x.dias, tasa?cop(x.interes):"-", rango].forEach(v=>r.append(el("td",v)));
+    t.append(r);
+  });
+  $("tabla").replaceChildren(t);
+};
+
+$("guia").onsubmit = ev => {
+  ev.preventDefault();
+  const [a,b,c,d] = ["q1","q2","q3","q4"].map(i=>$(i).value);
+  let titulo, texto;
+  if (a==="no") { titulo="Primero, asegurar la prueba"; texto="Antes de demandar conviene revisar soportes, obtener un reconocimiento de la deuda o un acuerdo de pago, o evaluar un proceso monitorio o declarativo." }
+  else if (d==="cliente") { titulo="Negociar un acuerdo de pago"; texto="Un acuerdo documentado puede recuperar el dinero sin romper la relación comercial." }
+  else if (d==="caja" && (b==="no" || c==="c")) { titulo="Evaluar la venta o cesión"; texto="Compare la oferta de compra con lo que esperaría recuperar, en cuánto tiempo y a qué costo." }
+  else if (b==="si") { titulo="Evaluar un proceso ejecutivo"; texto="Hay documento y posibles bienes o ingresos: el proceso ejecutivo con medidas cautelares es una opción a estudiar." }
+  else { titulo="Investigar bienes antes de decidir"; texto="Sin bienes identificados, demandar puede no traer pago. Conviene investigar y comparar con un acuerdo o una venta." }
+  if (c==="c") texto += " Importante: con más de un año de mora, revise la prescripción de inmediato.";
+  const r = $("resultado"); r.hidden=false;
+  r.replaceChildren(el("h3",titulo), el("p",texto), el("p","Orientación preliminar; cada caso requiere revisión de los documentos.","nota"));
+};
+
+$("form").onsubmit = ev => {
+  ev.preventDefault();
+  if (!WHATSAPP) { $("aviso").textContent = "El canal de WhatsApp aún no está configurado."; return }
+  const msg = `Hola, soy ${$("n").value}${$("e").value ? " de " + $("e").value : ""}. ${$("m").value}`;
+  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+};
+</script>
+</body>
+</html>
